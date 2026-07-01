@@ -1,0 +1,130 @@
+
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+ 
+body {
+  margin: 0;
+  background-color: #f4f6f5;
+  color: #222;
+}
+ 
+header {
+  background-color: #2f5d50;
+  color: white;
+  padding: 1.5rem;
+  text-align: center;
+}
+ 
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: center;
+  padding: 1rem;
+}
+ 
+.filtro {
+  padding: 0.5rem 1rem;
+  border: 1px solid #2f5d50;
+  background-color: white;
+  color: #2f5d50;
+  border-radius: 6px;
+  cursor: pointer;
+}
+ 
+.filtro:hover {
+  background-color: #e2eee9;
+}
+ 
+.filtro.activo {
+  background-color: #2f5d50;
+  color: white;
+}
+ 
+#contenedorTarjetas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  padding: 1rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+ 
+.tarjeta {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1rem;
+}
+ 
+.tarjeta h3 {
+  margin-top: 0;
+}
+ 
+.tarjeta button {
+  margin-top: 0.5rem;
+  cursor: pointer;
+}
+ 
+.tarjeta .descripcion {
+  display: none;
+}
+ 
+.tarjeta .descripcion.visible {
+  display: block;
+}
+ 
+#reserva {
+  max-width: 500px;
+  margin: 1rem auto;
+  padding: 1rem;
+  background-color: white;
+  border-radius: 8px;
+}
+ 
+form {
+  display: flex;
+  flex-direction: column;
+}
+ 
+label {
+  margin-top: 0.75rem;
+  font-weight: bold;
+}
+ 
+input, select {
+  padding: 0.5rem;
+  margin-top: 0.25rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+ 
+.error {
+  color: #b00020;
+  font-size: 0.85rem;
+  min-height: 1.1rem;
+}
+ 
+button[type="submit"] {
+  margin-top: 1rem;
+  padding: 0.6rem;
+  background-color: #2f5d50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+ 
+#mensajeExito {
+  color: #2f5d50;
+  font-weight: bold;
+}
+ 
+footer {
+  text-align: center;
+  padding: 1rem;
+  color: #555;
+}
+ 

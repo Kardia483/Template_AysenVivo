@@ -1,0 +1,70 @@
+
+
+Index · HTML
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aysén Vivo</title>
+  <link rel="stylesheet" href="AysenVivo.css">
+</head>
+<body>
+ 
+  <header>
+    <h1>🏔️ Aysén Vivo</h1>
+    <p>Turismo sostenible en la Patagonia</p>
+  </header>
+ 
+  <nav id="filtros">
+    <button class="filtro activo" data-categoria="Todos">Todos</button>
+    <button class="filtro" data-categoria="Navegación">Navegación</button>
+    <button class="filtro" data-categoria="Trekking">Trekking</button>
+    <button class="filtro" data-categoria="Pesca">Pesca</button>
+    <button class="filtro" data-categoria="Cultura">Cultura</button>
+  </nav>
+ 
+  <main>
+    <section id="catalogo">
+      <div id="contenedorTarjetas"></div>
+    </section>
+ 
+    <section id="reserva">
+      <h2>Reserva tu experiencia</h2>
+      <form id="formularioReserva">
+ 
+        <label for="nombre">Nombre completo</label>
+        <input type="text" id="nombre">
+        <span class="error" id="error-nombre"></span>
+ 
+        <label for="email">Email</label>
+        <input type="text" id="email">
+        <span class="error" id="error-email"></span>
+ 
+        <label for="experiencia">Experiencia</label>
+        <select id="experiencia">
+          <option value="">Selecciona</option>
+        </select>
+        <span class="error" id="error-experiencia"></span>
+ 
+        <label for="personas">Número de personas</label>
+        <input type="number" id="personas" min="1">
+        <span class="error" id="error-personas"></span>
+ 
+        <label for="fecha">Fecha</label>
+        <input type="date" id="fecha">
+ 
+        <button type="submit">Reservar</button>
+        <p id="mensajeExito" hidden></p>
+      </form>
+    </section>
+  </main>
+ 
+  <footer>
+    <p>🏔️ Patagonia Aysén — Reserva de Naturaleza</p>
+  </footer>
+ 
+  <script src="AysenVivo.js"></script>
+</body>
+</html>
+ 
